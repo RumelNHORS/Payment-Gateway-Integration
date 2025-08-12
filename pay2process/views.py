@@ -88,3 +88,21 @@ class LoginView(APIView):
 
         return backend_utils.api_response(True, "Login successful", result, status=status.HTTP_200_OK)
 
+
+
+
+
+from django.shortcuts import render
+from django.views.generic import TemplateView
+
+def register_page(request):
+    return render(request, "pay2process/register.html")
+
+def login_page(request):
+    return render(request, "pay2process/login.html")
+
+def dashboard_page(request):
+    return render(request, "pay2process/dashboard.html")
+
+
+
